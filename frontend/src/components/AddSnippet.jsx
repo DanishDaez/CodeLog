@@ -40,8 +40,7 @@ const AddSnippet = () => {
         setErrors(validationErrors);
       } else {
         console.log("success:");
-        const token =
-          "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2OTRjNWUxODQ4YjNjNWIwZTM4ZDU3MzgiLCJlbWFpbCI6ImdAZ21haWwuY29tIiwiaWF0IjoxNzY3MjcxOTU0LCJleHAiOjE3NjcyNzU1NTR9.suPBMVxiOQYhHWMyeX-F8XHclCmodj4YkxNsZowKLc8";
+        const token = "...";
 
         await axios.post(
           "http://localhost:3000/snippet",
